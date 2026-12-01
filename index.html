@@ -1,48 +1,55 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Weather App</title>
-
+    <meta name="description" content="Check current weather, temperature, humidity and wind conditions for cities around the world.">
+    <meta name="theme-color" content="#101a35">
+    <title>SkyCast — Weather Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <script src="scripts.js" defer></script>
 </head>
-
 <body>
+    <main class="app-shell">
+        <header class="topbar">
+            <a class="brand" href="#" aria-label="SkyCast home">
+                <span class="brand-mark" aria-hidden="true">☀</span>
+                <span>skycast<span class="brand-dot">.</span></span>
+            </a>
+            <span class="topbar-note">WEATHER, AT A GLANCE</span>
+        </header>
 
-    <div class="container">
+        <section class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow">YOUR DAILY WEATHER UPDATE</p>
+                <h1>Forecasts made <span>simple.</span></h1>
+                <p class="hero-description">Find the weather wherever your day takes you.</p>
+            </div>
 
-        <h1>Weather App</h1>
+            <form class="search-box" id="searchForm">
+                <span class="search-icon" aria-hidden="true">⌕</span>
+                <label class="visually-hidden" for="search">Search city</label>
+                <input type="search" id="search" name="city" placeholder="Search for a city..." autocomplete="off" maxlength="80" required>
+                <button id="searchBtn" type="submit">Search <span aria-hidden="true">→</span></button>
+            </form>
+            <p class="search-hint">Try a city like Delhi, London or Tokyo</p>
+        </section>
 
-        <p class="description">
-            Check real time weather for any city
-        </p>
+        <section id="weather" class="weather-panel" aria-live="polite" aria-busy="false">
+            <div class="empty-state">
+                <div class="empty-icon" aria-hidden="true">🌤️</div>
+                <h2>What's the weather like?</h2>
+                <p>Search for a city to see its latest weather conditions.</p>
+            </div>
+        </section>
 
-        <div class="search-box">
-
-            <input
-                type="text"
-                id="search"
-                placeholder="Enter city (e.g. Delhi)"
-            >
-
-            <button id="searchBtn">Search</button>
-
-        </div>
-
-        <div id="weather">
-
-            <p>Enter a city and press Search</p>
-
-        </div>
-
-    </div>
-
-
-    <script src="scripts.js"></script>
-
+        <footer class="footer">
+            <span>Made with curiosity by Dimpal</span>
+            <span>Weather data by <a href="https://open-meteo.com/" target="_blank" rel="noreferrer">Open-Meteo</a></span>
+        </footer>
+    </main>
 </body>
-
 </html>
