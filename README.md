@@ -2,16 +2,9 @@
 
 A responsive weather dashboard built with **HTML, CSS and Vanilla JavaScript**. Search for a city to explore its current weather, temperature, humidity, wind speed and daily high/low.
 
-## Preview
-
-Add a screenshot of the application here:
-
-`![SkyCast weather dashboard](./assets/weather-app-preview.png)`
-
 ## Features
 
-- Search weather by city name.
-- Submit a search using the Enter key.
+- Search weather by city name and submit with the Enter key.
 - View current temperature and feels-like temperature.
 - See humidity, wind speed and precipitation.
 - Check today's expected high and low temperatures.
